@@ -15,7 +15,7 @@ public class CalcServiceImpliments implements CalcService {
             try {
                 int n1 = Integer.parseInt(params.get("num1"));
                 int n2 = Integer.parseInt(params.get("num2"));
-                return new int[] {n1, n2};
+                return new int[]{n1, n2};
             } catch (NumberFormatException e) {
                 return new int[1];
             }

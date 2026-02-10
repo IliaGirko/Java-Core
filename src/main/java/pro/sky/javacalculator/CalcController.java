@@ -56,5 +56,4 @@ public class CalcController {
             return calcService.errorMessage("divide");
         }
     }
-
 }
